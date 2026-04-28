@@ -17,14 +17,6 @@
 - 대회 제공 참조문서를 `어문규범` QA 포맷으로 변환
 - train/dev 정답 설명을 활용한 question-positive_chunk weak labeling
 
-비담당 범위:
-
-- LLM fine-tuning
-- DoRA/LoRA 학습 파이프라인
-- 최종 inference 코드
-- embedding model training implementation
-- 최종 모델 weight 또는 adapter checkpoint
-
 ## Files
 
 ```text
