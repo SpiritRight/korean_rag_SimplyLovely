@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Competition/private data
+resource/
+data/
+*.pdf
+*.docx
+*.jsonl
+
+# Generated artifacts
+outputs/
+results/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Local notes/secrets
+*.env
+.env
+참고.txt
+midm.txt
